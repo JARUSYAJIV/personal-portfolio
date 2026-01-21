@@ -1,0 +1,164 @@
+/* ========== GLOBAL RESET ========== */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+/* ========== PAGE BACKGROUND COLORS (ALL PAGES) ========== */
+
+
+/* Home Page */
+.home-page {
+background-color: red; /* Light Pink */
+color: black
+}
+
+
+/* About Page */
+.about-bg {
+background-color: black; /* Light Cyan */
+color: red;
+}
+
+
+.about-section {
+font-size: 26px;
+
+}
+
+
+/* Contact Page */
+.contact-page {
+background-color: red; /* Light Purple */
+color: black;
+font-size: 26px;;
+}
+
+
+/* Portfolio Page */
+.portfolio-page {
+background-color: red; /* Light Green */
+color: black;
+font-size: 26px;
+}
+
+
+/* Extra / Any Other Page */
+.other-page {
+background-color: red; /* Light Orange */
+}
+
+
+/* ========== HEADER ========== */
+.header {
+text-align: center;
+background-color: red; /* Rose */
+color: black;
+padding: 30px;
+}
+
+
+/* ========== NAVBAR ========== */
+.navbar {
+background-color: black; /* Violet */
+padding: 12px;
+text-align: center;
+}
+
+
+.navbar a {
+color: black;
+text-decoration: none;
+margin: 8px;
+padding: 10px 16px;
+border-radius: 20px;
+background-color: red;
+font-weight: bold;
+}
+
+
+.navbar a:hover {
+background-color: red; /* Yellow */
+color: black;
+}
+
+
+/* ========== LAYOUT ========== */
+.container {
+display: flex;
+padding: 25px;
+background-color: red
+}
+
+
+.content {
+flex: 3;
+background-color: black;
+padding: 20px;
+border-radius: 20px;
+margin-right: 15px;
+color: red;
+}
+
+
+.sidebar {
+flex: 1;
+background-color: black; /* Green */
+padding: 20px;
+border-radius: 20px;
+color: red
+}
+
+.highlight {
+color: red;
+font-weight: bold;
+}
+
+
+/* ========== IMAGES ========== */
+.float-left {
+float: left;
+width: 200px;
+margin: 15px;
+border-radius: 15px;
+border: 4px solid #fb7185;
+}
+
+
+.float-right {
+float: right;
+width: 200px;
+margin: 15px;
+border-radius: 15px;
+border: 4px solid #6366f1;
+}
+
+.card {
+background-color: red; /* Yellow */
+padding: 25px;
+margin: 20px;
+border-radius: 25px;
+font-size: 18px;
+font-weight: bold;
+}
+
+
+/* ========== CONTACT SECTION ========== */
+.contact-box {
+background-color: red; /* Pink */
+padding: 25px;
+margin: 30px;
+border-radius: 25px;
+}
+
+
+/* ========== FOOTER ========== */
+.footer {
+background-color: red; /* Dark Blue */
+color: black;
+text-align: center;
+padding: 185px;
+}
+
